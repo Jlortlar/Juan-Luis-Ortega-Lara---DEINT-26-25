@@ -9,8 +9,6 @@ for (let i = 0; i < 100; i++) { //Realizamos lo siguiente 100 veces
     //añadimos el número al array
 }
 
-//Mostrar por consola la tabla de contenidos
-console.table(numbers);
 
 //Escoger cuatro elementos
 for (let i = 0; i < 4; i++) {
@@ -20,6 +18,9 @@ for (let i = 0; i < 4; i++) {
     //mostramos por pantalla el elemento escogido
 }
 
+//Mostrar por consola la tabla de contenidos
+
+console.table(numbers);
 
 document.getElementById('btn').addEventListener('click', () => {
     document.getElementById('greeting').textContent = 'You clicked!';
