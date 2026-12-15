@@ -1,0 +1,55 @@
+body {
+    font-family: 'Bahnschrift SemiBold';
+    padding: 24px;
+    color: #ffffff;
+    background-color: rgb(72, 62, 77);
+}
+
+fieldset{
+    font-family: 'Bahnschrift Light';
+    padding: 24px;
+    margin: 20px;
+    background-color: rgb(46, 41, 49);
+    border-radius:2cap;
+}
+
+legend{
+    font-family: 'Bahnschrift SemiBold';
+    font-weight: 600;
+    color: #ffffff;
+    font-size: large;
+}
+
+label {
+    font-family: 'Bahnschrift SemiBold';
+    padding: 10px;
+    color: #ffffff;
+}
+
+input {
+    font-family: 'Bahnschrift Light';
+    padding: 10px;
+    margin: 5px;
+    color: #cecece;
+    background-color: rgb(26, 21, 31);
+    border-radius:1cap;
+    border: rgb(84, 72, 90);
+}
+select {
+    font-family: 'Bahnschrift Light';
+    padding: 10px;
+    margin: 5px;
+    color: #cecece;
+    background-color: rgb(26, 21, 31);
+    border-radius:1cap;
+    border: rgb(84, 72, 90);
+}
+textarea {
+    font-family: 'Bahnschrift Light';
+    padding: 10px;
+    margin: 5px;
+    color: #cecece;
+    background-color: rgb(26, 21, 31);
+    border-radius:1cap;
+    border: rgb(84, 72, 90);
+}

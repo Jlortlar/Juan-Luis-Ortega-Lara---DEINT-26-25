@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>My Playground</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <form action="/action_page.php">
+
+            <fieldset><legend>Información Personal:</legend>
+                <label for="username">Nombre:</label><br>
+                <input type="text" id="username" name="username" placeholder="Su nombre" required><br>
+                
+                <label for="usersurname">Apellidos:</label><br>
+                <input type="text" id="usersurname" name="usersurname" placeholder="Sus apellidos" required><br>
+
+                <label for="telefono">Telefono:</label><br>
+                <input type="text" id="telefono" name="telefono" placeholder="000000000" required maxlength="9" pattern="[0-9]{9}"><br>
+                
+                <label for="mail">E-mail:</label><br>
+                <input type="text" id="mail" name="mail" placeholder="correo@correo.com" required pattern=".+@.+\."><br>
+
+            </fieldset> 
+            
+            <fieldset><legend>Detalles de la Inscripción:</legend>
+
+                <label>Tipo de Entrada</label><br>
+                    <input type="radio" id="entradageneral" name="entrada" value="General" checked="true">
+                    <label for="html">General</label><br>
+
+                    <input type="radio" id="entradaestudiante" name="entrada" value="Estudiante">
+                    <label for="css">Estudiante</label><br>
+
+                    <input type="radio" id="entradavip" name="entrada" value="VIP">
+                    <label for="javascript">VIP</label>
+                <br><br>
+
+                <label for="fechaevento">Elija la fecha:</label><br>
+                <input type="date" id="fechaevento" name="fechaevento"><br>
+
+                <label for="acompa">Acompañantes:</label><br>
+                <input type="number" id="acompa" name="acompa" value="0" min="0" max="5"><br>
+
+                <input type="hidden" id="idevento" name="idevento" value="0"><br>
+
+                <label for="comprobante">Comprobante de estudiante:</label><br>
+                <input type="file" id="comprobante" name="comprobante" accept="image/png, image/jpeg, .pdf">
+            </fieldset> 
+            
+            <fieldset><legend>Prefencias y Talleres:</legend>
+                <label for="talleres">Elija taller/es a los que participar (Elección múltiple):</label>
+                <br>
+                <select name="talleres" id="talleres" multiple size="4">
+                    <option value="Taller 1">Taller 1</option>
+                    <option value="Taller 2">Taller 2</option>
+                    <option value="Taller 3">Taller 3</option>
+                    <option value="Taller 4">Taller 4</option>
+                </select>
+                <br><br>
+
+                <label for="buscasesiones">Busque sesiones o ponentes.:</label><br>
+                <input type="text" id="buscasesiones" name="buscasesiones" placeholder="Escriba la sesión o ponente deseado"><br>
+                
+                <label for="printcolor">Elige color de acreditación:</label><br>
+                <input type="color" id="printcolor" name="printcolor">
+            
+            </fieldset> 
+            <fieldset><legend>Cuenta de Usuario:</legend>
+
+                <label for="pwd">Contraseña:</label><br>
+                <input type="password" id="pwd" name="pwd" placeholder="Su contraseña" minlength="8"><br>
+
+                <label for="pwd2">Confirmar contraseña:</label><br>
+                <input type="password" id="pwd2" name="pwd2" placeholder="Escriba de nuevo la contraseña" minlength="8"><br>
+                
+                <br>
+                <label for="experiencia">Nivel de experiencia:</label><br>
+                <input type="range" id="experiencia" name="experiencia" value="0" min="0" max="10">
+                <br>
+
+                <label for="portfolio">Enlace a portfolio o LinkedIn:</label><br>
+                <input type="url" id="portfolio" name="portfolio" placeholder="Escriba aquí el enlace">
+                
+                <br><br>
+                <label for="pais">Ponga su país de origen:</label>
+                <br>
+                <select name="pais" id="pais" >
+                    <option value="España">España</option>
+                    <option value="Portugal">Portugal</option>
+                    <option value="Francia">Francia</option>
+                    <option value="Alemania">Alemania</option>
+                </select>
+                <br>
+                <br>
+                <label for="sobreti">Escriba una breve biografía:</label><br>
+                <textarea id="sobreti" name="sobreti" rows="4" cols="50" maxlength="300" placeholder="He trabajado/tengo experiencia en... Tengo conocimientos/estudios de..."></textarea>
+                <br>
+            </fieldset> 
+            
+            <label for="QaA">Preguntas o Comentarios:</label><br>
+            <textarea id="QaA" name="QaA" rows="4" cols="50" maxlength="300"></textarea>
+            <br>
+
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar">
+            <input type="button" value="Ayuda" onclick="">
+        </form>
+        <!--
+            <h1 id="Description">Ponga dos números para generar un número aleatorio entre ambos</h1>
+            <input id="userinput1" type="text"></input>
+            <input id="userinput2" type="text"></input>
+            <button id="btn">Procesar</button>
+            <p id="resultado">Número</p>
+            <script src="script.js"></script> 
+        -->
+    </body>
+</html>
